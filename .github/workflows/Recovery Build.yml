@@ -32,10 +32,10 @@ jobs:
     env:
       SYNC_URL: https://github.com/AERA-Recovery/android_manifest.git
       MANIFEST_BRANCH: "aera-16.0"
-      DEVICE_TREE_URL: https://github.com/AzzyC/android_device_xiaomi_peridot-AERA
+      DEVICE_TREE_URL: https://github.com/FPA-Development/android_device_xiaomi_zorn-AERA
       DEVICE_TREE_BRANCH: ${{ inputs.device_tree_branch }}
-      DEVICE_PATH: device/xiaomi/peridot
-      DEVICE_NAME: peridot
+      DEVICE_PATH: device/xiaomi/zorn
+      DEVICE_NAME: zorn
       BUILD_TARGET: recovery
       TELEGRAM_CHAT_ID: ${{ inputs.notification_mode == 'quiet' && '-1002917930475' || '-1001480977582' }}
       TZ: Europe/London
